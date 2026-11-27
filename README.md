@@ -702,6 +702,10 @@ SESSION ID: 058d6e873410870bb920e6aebda023f94514f6959c9823a4222265a1adeed69719
 ## n0n
 nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad[.]onion   
 
+## OSIRIS
+osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad[.]onion \
+TOX 0C0DA11B968A62B5C51D509A863F9D7CC3E93E849B68DA0D6B293F6317C39545FFEB2D816F43 \
+Session 05a3822ca6625750b845f2c19ba41f0a2dc18017a41e4c258f199063f50e67c919
 
 
 
